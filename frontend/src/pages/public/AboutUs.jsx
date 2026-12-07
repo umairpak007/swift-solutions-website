@@ -66,10 +66,10 @@ export default function AboutUs() {
   ];
 
   const team = [
-    { name: 'Umair', role: 'Founder & CEO', initial: 'MA' },
-    { name: 'Sarah Khan', role: 'Technical Director', initial: 'SK' },
-    { name: 'Ahmed Raza', role: 'Sales Manager', initial: 'AR' },
-    { name: 'Fatima Noor', role: 'Customer Relations', initial: 'FN' }
+    { name: 'M.Umair', role: 'Founder & CEO', initial: 'MA' },
+    { name: 'Samran', role: 'Technical Support', initial: 'SK' },
+    { name: 'M. Umair', role: 'Sales Manager', initial: 'AR' },
+    { name: 'Sumaira Arshad', role: 'Customer Relations', initial: 'FN' }
   ];
 
   return (
