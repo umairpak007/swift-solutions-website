@@ -226,7 +226,7 @@ export default function AboutUs() {
               fontSize: '1.5rem', fontWeight: 700, color: '#1e40af',
               marginBottom: '1rem'
             }}>
-              Our Mission
+              The Mission
             </h3>
             <p style={{ color: '#4b5563', lineHeight: 1.8, fontSize: '1rem' }}>
               To empower businesses with cutting-edge printing and copying solutions that enhance productivity, 
@@ -257,7 +257,7 @@ export default function AboutUs() {
               fontSize: '1.5rem', fontWeight: 700, color: '#0c4a6e',
               marginBottom: '1rem'
             }}>
-              Our Vision
+              The Vision
             </h3>
             <p style={{ color: '#4b5563', lineHeight: 1.8, fontSize: '1rem' }}>
               To become the leading provider of printing solutions in the region, recognized for our 
